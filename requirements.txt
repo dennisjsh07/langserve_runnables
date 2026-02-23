@@ -1,0 +1,6 @@
+fastapi
+uvicorn 
+langserve 
+python-dotenv
+langchain-groq
+sse_starlette
